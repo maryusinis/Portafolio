@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio Profesional - Maryury Sinisterra</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+:root{--primary:#4c1d95;--secondary:#9333ea;--light:#faf5ff;--text:#4b5563;--white:#ffffff;}
+body{background:var(--light);color:var(--text);}
+header{background:linear-gradient(135deg,#4c1d95,#9333ea);color:white;text-align:center;padding:80px 20px;}
+header h1{font-size:3rem;margin-bottom:10px;}
+header p{font-size:1.2rem;}
+.boton-pdf{background:#9333ea;color:white;border:none;padding:15px 30px;border-radius:10px;cursor:pointer;font-size:16px;font-weight:600;margin-top:20px;}
+nav{background:white;box-shadow:0 2px 10px rgba(0,0,0,.1);position:sticky;top:0;}
+nav ul{display:flex;justify-content:center;list-style:none;padding:15px;flex-wrap:wrap;}
+nav li{margin:0 15px;}
+nav a{text-decoration:none;color:var(--primary);font-weight:600;}
+section{max-width:1100px;margin:auto;padding:70px 20px;}
+.titulo{text-align:center;margin-bottom:40px;}
+.titulo h2{color:var(--secondary);}
+.card{background:white;padding:30px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.08);}
+.habilidades{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.habilidad{background:white;padding:20px;border-radius:12px;text-align:center;box-shadow:0 5px 15px rgba(0,0,0,.08);}
+.redes{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:25px;}
+.red-social{background:#9333ea;color:white;padding:12px 20px;border-radius:10px;text-decoration:none;}
+.badge{display:inline-block;background:#ede9fe;color:#6d28d9;padding:8px 15px;border-radius:20px;margin:5px;}
+footer{background:var(--primary);color:white;text-align:center;padding:25px;}
+@media print{.boton-pdf,nav{display:none;} .card{box-shadow:none;border:1px solid #ddd;} footer{background:white;color:black;}}
+</style>
+</head>
+<body>
+<header>
+<h1>Maryury Sinisterra Sinisterra</h1>
+<p>Estudiante de Administración Tecnológica | Gestión Empresarial | Sistemas de Información</p>
+<button class="boton-pdf" onclick="descargarPDF()">📄 Descargar Portafolio en PDF</button>
+</header>
+
+<nav><ul>
+<li><a href="#acerca">Acerca de mí</a></li>
+<li><a href="#formacion">Formación</a></li>
+<li><a href="#habilidades">Habilidades</a></li>
+<li><a href="#experiencia">Experiencia</a></li>
+<li><a href="#redes">Redes Sociales</a></li>
+</ul></nav>
+
+<section id="acerca"><div class="titulo"><h2>Acerca de mí</h2></div>
+<div class="card">
+<p><strong>Lugar de nacimiento:</strong> El Charco, Nariño, Colombia.</p><br>
+<p>Soy estudiante de Administración Tecnológica y egresada de Tecnología en Gestión Empresarial. Me caracterizo por ser una persona responsable, analítica y con gran capacidad de adaptación frente a los cambios y desafíos de los proyectos profesionales.</p>
+</div></section>
+
+<section id="formacion"><div class="titulo"><h2>Formación Académica</h2></div>
+<div class="card">
+<p>• Técnica en Auxiliar Administrativa</p>
+<p>• Tecnología en Gestión Empresarial</p>
+<p>• Administración Tecnológica (Sexto semestre)</p>
+</div></section>
+
+<section id="habilidades"><div class="titulo"><h2>Habilidades</h2></div>
+<div class="habilidades">
+<div class="habilidad">Sistemas de Información</div>
+<div class="habilidad">Tableros de Control</div>
+<div class="habilidad">Excel Avanzado</div>
+<div class="habilidad">Manejo de IA</div>
+<div class="habilidad">Herramientas Ofimáticas</div>
+<div class="habilidad">Trabajo en Equipo</div>
+<div class="habilidad">Comunicación Asertiva</div>
+<div class="habilidad">Análisis de Datos</div>
+</div></section>
+
+<section id="experiencia"><div class="titulo"><h2>Experiencia Laboral</h2></div>
+<div class="card">
+<p><strong>Medicina Intensiva de Tolima</strong> – Auxiliar Administrativo (21/05/2021 - 17/06/2022)</p><br>
+<p><strong>Teleperformance</strong> – Asesora Call Center (09/03/2023 - 19/06/2025)</p><br>
+<p><strong>Dar Ayuda</strong> – Asesora Call Center (13/06/2025 - Actual)</p>
+</div></section>
+
+<section><div class="titulo"><h2>Perfil Profesional</h2></div>
+<div class="card" style="text-align:center;">
+<span class="badge">Administración Tecnológica</span>
+<span class="badge">Gestión Empresarial</span>
+<span class="badge">Sistemas de Información</span>
+<span class="badge">Excel</span>
+<span class="badge">IA</span>
+</div></section>
+
+<section id="redes"><div class="titulo"><h2>Redes Sociales</h2></div>
+<div class="card" style="text-align:center;">
+<div class="redes">
+<a class="red-social" href="https://www.facebook.com">Facebook: Maryury Sinisterra</a>
+<a class="red-social" href="https://www.instagram.com/maryusinis0209">Instagram: @Maryusinis0209</a>
+<a class="red-social" href="https://www.tiktok.com/@maryusinis0209">TikTok: @maryusinis0209</a>
+</div></div></section>
+
+<footer>© 2026 Maryury Sinisterra Sinisterra | Portafolio Profesional</footer>
+
+<script>
+function descargarPDF(){ window.print(); }
+</script>
+</body>
+</html>
